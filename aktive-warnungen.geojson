@@ -1,4 +1,177 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mow.DE-NW-BOR-SE059-20261201-59-000#1",
+      "properties": {
+        "warnId": "mow.DE-NW-BOR-SE059-20261201-59-000",
+        "strokeColor": "#F2C811",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#F2C811",
+        "fillOpacity": 0.4,
+        "zIndex": 20,
+        "FeatureID": "mow.DE-NW-BOR-SE059-20261201-59-000#1",
+        "WarnungID": "mow.DE-NW-BOR-SE059-20261201-59-000",
+        "Version": 22,
+        "Titel": "Kampfmittelfund - Stadtlohn, Engelstraße",
+        "Quelle": "MoWaS",
+        "QuellEndpunkt": "mowas",
+        "Eventcode": "BBK-EVC-079",
+        "Kategorie": "Warnung",
+        "Klassifizierung": "Eventcode",
+        "Schweregrad": "Minor",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-01T08:40:55+01:00",
+        "Ablauf": null,
+        "MinLongitude": 6.9255,
+        "MaxLongitude": 6.9284,
+        "MinLatitude": 51.9919,
+        "MaxLatitude": 51.9937,
+        "color": "#F2C811",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.9255,
+              51.9925
+            ],
+            [
+              6.9255,
+              51.9927
+            ],
+            [
+              6.9255,
+              51.9929
+            ],
+            [
+              6.9255,
+              51.9931
+            ],
+            [
+              6.9256,
+              51.9932
+            ],
+            [
+              6.9258,
+              51.9934
+            ],
+            [
+              6.926,
+              51.9935
+            ],
+            [
+              6.9262,
+              51.9936
+            ],
+            [
+              6.9265,
+              51.9937
+            ],
+            [
+              6.9268,
+              51.9937
+            ],
+            [
+              6.9271,
+              51.9937
+            ],
+            [
+              6.9273,
+              51.9937
+            ],
+            [
+              6.9276,
+              51.9936
+            ],
+            [
+              6.9279,
+              51.9935
+            ],
+            [
+              6.9281,
+              51.9934
+            ],
+            [
+              6.9282,
+              51.9933
+            ],
+            [
+              6.9284,
+              51.9931
+            ],
+            [
+              6.9284,
+              51.9929
+            ],
+            [
+              6.9284,
+              51.9927
+            ],
+            [
+              6.9284,
+              51.9926
+            ],
+            [
+              6.9283,
+              51.9924
+            ],
+            [
+              6.9281,
+              51.9922
+            ],
+            [
+              6.9279,
+              51.9921
+            ],
+            [
+              6.9277,
+              51.992
+            ],
+            [
+              6.9274,
+              51.9919
+            ],
+            [
+              6.9271,
+              51.9919
+            ],
+            [
+              6.9268,
+              51.9919
+            ],
+            [
+              6.9266,
+              51.9919
+            ],
+            [
+              6.9263,
+              51.992
+            ],
+            [
+              6.926,
+              51.9921
+            ],
+            [
+              6.9258,
+              51.9922
+            ],
+            [
+              6.9256,
+              51.9924
+            ],
+            [
+              6.9255,
+              51.9925
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

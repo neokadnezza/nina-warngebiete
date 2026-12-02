@@ -1,4 +1,441 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mow.DE-HH-HH-SE033-20261202-33-001#1",
+      "properties": {
+        "warnId": "mow.DE-HH-HH-SE033-20261202-33-001",
+        "strokeColor": "#F2C811",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#F2C811",
+        "fillOpacity": 0.4,
+        "zIndex": 20,
+        "FeatureID": "mow.DE-HH-HH-SE033-20261202-33-001#1",
+        "WarnungID": "mow.DE-HH-HH-SE033-20261202-33-001",
+        "Version": 22,
+        "Titel": "Störung der Stromversorgung - Hamburg",
+        "Quelle": "MoWaS",
+        "QuellEndpunkt": "mowas",
+        "Eventcode": "BBK-EVC-063",
+        "Kategorie": "Kritische Infrastruktur",
+        "Klassifizierung": "Eventcode",
+        "Schweregrad": "Minor",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Update",
+        "Beginn": "2026-12-02T12:04:53+01:00",
+        "Ablauf": null,
+        "MinLongitude": 9.956,
+        "MaxLongitude": 10.0328,
+        "MinLatitude": 53.6007,
+        "MaxLatitude": 53.6237,
+        "color": "#F2C811",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.956,
+              53.6117
+            ],
+            [
+              9.9595,
+              53.6148
+            ],
+            [
+              9.9639,
+              53.6162
+            ],
+            [
+              9.9663,
+              53.6161
+            ],
+            [
+              9.9723,
+              53.6194
+            ],
+            [
+              9.9767,
+              53.6215
+            ],
+            [
+              9.9803,
+              53.6178
+            ],
+            [
+              9.9823,
+              53.6174
+            ],
+            [
+              9.9853,
+              53.618
+            ],
+            [
+              9.9894,
+              53.6201
+            ],
+            [
+              9.9914,
+              53.6198
+            ],
+            [
+              9.9932,
+              53.6197
+            ],
+            [
+              10.0025,
+              53.6224
+            ],
+            [
+              10.0097,
+              53.6237
+            ],
+            [
+              10.0152,
+              53.6176
+            ],
+            [
+              10.0173,
+              53.6157
+            ],
+            [
+              10.0273,
+              53.6197
+            ],
+            [
+              10.0289,
+              53.6199
+            ],
+            [
+              10.031,
+              53.6197
+            ],
+            [
+              10.0304,
+              53.6151
+            ],
+            [
+              10.0328,
+              53.6079
+            ],
+            [
+              10.0306,
+              53.6092
+            ],
+            [
+              10.0286,
+              53.6098
+            ],
+            [
+              10.025,
+              53.6102
+            ],
+            [
+              9.9958,
+              53.6023
+            ],
+            [
+              9.9909,
+              53.6007
+            ],
+            [
+              9.9843,
+              53.6019
+            ],
+            [
+              9.9708,
+              53.6032
+            ],
+            [
+              9.9607,
+              53.6064
+            ],
+            [
+              9.956,
+              53.6117
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mow.DE-RP-LU-SE005-20261202-5-000#1",
+      "properties": {
+        "warnId": "mow.DE-RP-LU-SE005-20261202-5-000",
+        "strokeColor": "#F2C811",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#F2C811",
+        "fillOpacity": 0.4,
+        "zIndex": 20,
+        "FeatureID": "mow.DE-RP-LU-SE005-20261202-5-000#1",
+        "WarnungID": "mow.DE-RP-LU-SE005-20261202-5-000",
+        "Version": 22,
+        "Titel": "Evakuierung aufgrund Entschärfung einer Weltkriegsbombe - Stadt Ludwigshafen am Rhein",
+        "Quelle": "MoWaS",
+        "QuellEndpunkt": "mowas",
+        "Eventcode": "BBK-EVC-079",
+        "Kategorie": "Warnung",
+        "Klassifizierung": "Eventcode",
+        "Schweregrad": "Minor",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-02T12:18:52+01:00",
+        "Ablauf": null,
+        "MinLongitude": 8.427,
+        "MaxLongitude": 8.4412,
+        "MinLatitude": 49.4392,
+        "MaxLatitude": 49.4493,
+        "color": "#F2C811",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.427,
+              49.4441
+            ],
+            [
+              8.4283,
+              49.4455
+            ],
+            [
+              8.429,
+              49.4465
+            ],
+            [
+              8.4282,
+              49.4479
+            ],
+            [
+              8.4322,
+              49.4493
+            ],
+            [
+              8.4411,
+              49.4466
+            ],
+            [
+              8.4412,
+              49.4395
+            ],
+            [
+              8.4291,
+              49.4392
+            ],
+            [
+              8.4283,
+              49.4412
+            ],
+            [
+              8.428,
+              49.4415
+            ],
+            [
+              8.4279,
+              49.4416
+            ],
+            [
+              8.4275,
+              49.442
+            ],
+            [
+              8.4275,
+              49.4427
+            ],
+            [
+              8.4277,
+              49.4427
+            ],
+            [
+              8.4276,
+              49.4442
+            ],
+            [
+              8.427,
+              49.4441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mow.DE-NW-EU-SE091-20261202-109-000#1",
+      "properties": {
+        "warnId": "mow.DE-NW-EU-SE091-20261202-109-000",
+        "strokeColor": "#F2C811",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#F2C811",
+        "fillOpacity": 0.4,
+        "zIndex": 20,
+        "FeatureID": "mow.DE-NW-EU-SE091-20261202-109-000#1",
+        "WarnungID": "mow.DE-NW-EU-SE091-20261202-109-000",
+        "Version": 22,
+        "Titel": "Fund einer Weltkriegsbombe in Euskirchen - Stadt Euskirchen",
+        "Quelle": "MoWaS",
+        "QuellEndpunkt": "mowas",
+        "Eventcode": "BBK-EVC-079",
+        "Kategorie": "Warnung",
+        "Klassifizierung": "Eventcode",
+        "Schweregrad": "Minor",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-02T12:27:33+01:00",
+        "Ablauf": null,
+        "MinLongitude": 6.8111,
+        "MaxLongitude": 6.8256,
+        "MinLatitude": 50.6569,
+        "MaxLatitude": 50.6661,
+        "color": "#F2C811",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.8111,
+              50.6609
+            ],
+            [
+              6.8111,
+              50.6618
+            ],
+            [
+              6.8113,
+              50.6627
+            ],
+            [
+              6.8118,
+              50.6636
+            ],
+            [
+              6.8126,
+              50.6643
+            ],
+            [
+              6.8136,
+              50.665
+            ],
+            [
+              6.8147,
+              50.6655
+            ],
+            [
+              6.816,
+              50.6659
+            ],
+            [
+              6.8174,
+              50.6661
+            ],
+            [
+              6.8188,
+              50.6661
+            ],
+            [
+              6.8202,
+              50.666
+            ],
+            [
+              6.8216,
+              50.6656
+            ],
+            [
+              6.8228,
+              50.6651
+            ],
+            [
+              6.8238,
+              50.6645
+            ],
+            [
+              6.8246,
+              50.6638
+            ],
+            [
+              6.8252,
+              50.663
+            ],
+            [
+              6.8255,
+              50.6621
+            ],
+            [
+              6.8256,
+              50.6612
+            ],
+            [
+              6.8253,
+              50.6603
+            ],
+            [
+              6.8248,
+              50.6595
+            ],
+            [
+              6.8241,
+              50.6587
+            ],
+            [
+              6.8231,
+              50.658
+            ],
+            [
+              6.8219,
+              50.6575
+            ],
+            [
+              6.8206,
+              50.6571
+            ],
+            [
+              6.8192,
+              50.6569
+            ],
+            [
+              6.8178,
+              50.6569
+            ],
+            [
+              6.8164,
+              50.657
+            ],
+            [
+              6.8151,
+              50.6574
+            ],
+            [
+              6.8139,
+              50.6579
+            ],
+            [
+              6.8129,
+              50.6585
+            ],
+            [
+              6.812,
+              50.6592
+            ],
+            [
+              6.8114,
+              50.66
+            ],
+            [
+              6.8111,
+              50.6609
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

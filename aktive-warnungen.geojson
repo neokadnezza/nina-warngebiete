@@ -1,4 +1,177 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mow.DE-BY-AB-W169-20261203-000#1",
+      "properties": {
+        "warnId": "mow.DE-BY-AB-W169-20261203-000",
+        "strokeColor": "#750000",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#750000",
+        "fillOpacity": 0.55,
+        "zIndex": 50,
+        "FeatureID": "mow.DE-BY-AB-W169-20261203-000#1",
+        "WarnungID": "mow.DE-BY-AB-W169-20261203-000",
+        "Version": 23,
+        "Titel": "Fliegerbombe in Hösbach: Evakuierung, Sperrungen auf der A3 und Schulausfall am Do - Hösbach",
+        "Quelle": "MoWaS",
+        "QuellEndpunkt": "mowas",
+        "Eventcode": "BBK-EVC-079",
+        "Kategorie": "Warnung",
+        "Klassifizierung": "Eventcode",
+        "Schweregrad": "Extreme",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-03T08:12:02+01:00",
+        "Ablauf": null,
+        "MinLongitude": 9.1939,
+        "MaxLongitude": 9.2093,
+        "MinLatitude": 49.9981,
+        "MaxLatitude": 50.008,
+        "color": "#750000",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.1939,
+              50.0026
+            ],
+            [
+              9.1939,
+              50.0036
+            ],
+            [
+              9.1942,
+              50.0045
+            ],
+            [
+              9.1948,
+              50.0054
+            ],
+            [
+              9.1956,
+              50.0062
+            ],
+            [
+              9.1967,
+              50.0069
+            ],
+            [
+              9.198,
+              50.0075
+            ],
+            [
+              9.1994,
+              50.0078
+            ],
+            [
+              9.2009,
+              50.008
+            ],
+            [
+              9.2024,
+              50.008
+            ],
+            [
+              9.2039,
+              50.0078
+            ],
+            [
+              9.2053,
+              50.0075
+            ],
+            [
+              9.2065,
+              50.0069
+            ],
+            [
+              9.2076,
+              50.0062
+            ],
+            [
+              9.2085,
+              50.0054
+            ],
+            [
+              9.209,
+              50.0045
+            ],
+            [
+              9.2093,
+              50.0035
+            ],
+            [
+              9.2093,
+              50.0025
+            ],
+            [
+              9.209,
+              50.0016
+            ],
+            [
+              9.2084,
+              50.0007
+            ],
+            [
+              9.2076,
+              49.9999
+            ],
+            [
+              9.2065,
+              49.9992
+            ],
+            [
+              9.2053,
+              49.9986
+            ],
+            [
+              9.2038,
+              49.9983
+            ],
+            [
+              9.2024,
+              49.9981
+            ],
+            [
+              9.2008,
+              49.9981
+            ],
+            [
+              9.1993,
+              49.9983
+            ],
+            [
+              9.1979,
+              49.9987
+            ],
+            [
+              9.1967,
+              49.9992
+            ],
+            [
+              9.1956,
+              49.9999
+            ],
+            [
+              9.1948,
+              50.0007
+            ],
+            [
+              9.1942,
+              50.0016
+            ],
+            [
+              9.1939,
+              50.0026
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

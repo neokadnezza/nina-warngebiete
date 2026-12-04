@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-04T02:36:52Z",
-  "started_at_utc": "2026-12-04T02:36:51Z",
+  "generated_at_utc": "2026-12-04T05:37:18Z",
+  "started_at_utc": "2026-12-04T05:37:17Z",
   "sources_requested": [
     "mowas",
     "dwd",
@@ -19,7 +19,7 @@
   },
   "source_errors": {},
   "overview_total": 6,
-  "active_total": 6,
+  "active_total": 5,
   "relevant_total": 0,
   "unclassified_total": 0,
   "geometry_requests_failed": 0,

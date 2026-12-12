@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-12T11:53:30Z",
-  "started_at_utc": "2026-12-12T11:53:28Z",
+  "generated_at_utc": "2026-12-12T14:53:30Z",
+  "started_at_utc": "2026-12-12T14:53:30Z",
   "sources_requested": [
     "mowas",
     "dwd",
@@ -19,7 +19,7 @@
   },
   "source_errors": {},
   "overview_total": 13,
-  "active_total": 8,
+  "active_total": 7,
   "relevant_total": 3,
   "unclassified_total": 2,
   "geometry_requests_failed": 0,
@@ -27,5 +27,5 @@
   "feature_count": 3,
   "sha256": "0a83735d509a1fc6a97a6a70c3cf6ea077806b260d3c2c89fb2fa59bee057287",
   "uploaded_to_github": true,
-  "github_changed": true
+  "github_changed": false
 }

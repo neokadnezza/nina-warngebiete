@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-12T02:52:51Z",
-  "started_at_utc": "2026-12-12T02:52:48Z",
+  "generated_at_utc": "2026-12-12T05:53:12Z",
+  "started_at_utc": "2026-12-12T05:53:09Z",
   "sources_requested": [
     "mowas",
     "dwd",
@@ -19,13 +19,13 @@
   },
   "source_errors": {},
   "overview_total": 13,
-  "active_total": 13,
-  "relevant_total": 7,
+  "active_total": 12,
+  "relevant_total": 6,
   "unclassified_total": 4,
   "geometry_requests_failed": 0,
   "warnings_without_geometry": 0,
-  "feature_count": 7,
-  "sha256": "6d93c60fb41bbbafbe1acfacaede70a985ea97fb4170507fa342cdb1d9ea00d5",
+  "feature_count": 6,
+  "sha256": "8b01fb79a56ff8e0fd1c3f1aa733f3add857f71e24c287c5867fed2966cd67f3",
   "uploaded_to_github": true,
   "github_changed": true
 }

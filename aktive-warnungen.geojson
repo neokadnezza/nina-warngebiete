@@ -4007,34 +4007,582 @@
     },
     {
       "type": "Feature",
-      "id": "lhp.LHP.ST.catf8b281460da79eb34028bf11a077d32f#1",
+      "id": "lhp.LHP.SN.2026-12-14T053000CET-MU_08-1#1",
       "properties": {
-        "warnId": "lhp.LHP.ST.catf8b281460da79eb34028bf11a077d32f",
-        "strokeColor": "#808080",
+        "warnId": "lhp.LHP.SN.2026-12-14T053000CET-MU_08-1",
+        "strokeColor": "#FF8C00",
         "strokeOpacity": 1.0,
         "strokeWeight": 1,
-        "fillColor": "#808080",
-        "fillOpacity": 0.35,
-        "zIndex": 10,
-        "FeatureID": "lhp.LHP.ST.catf8b281460da79eb34028bf11a077d32f#1",
-        "WarnungID": "lhp.LHP.ST.catf8b281460da79eb34028bf11a077d32f",
+        "fillColor": "#FF8C00",
+        "fillOpacity": 0.45,
+        "zIndex": 30,
+        "FeatureID": "lhp.LHP.SN.2026-12-14T053000CET-MU_08-1#1",
+        "WarnungID": "lhp.LHP.SN.2026-12-14T053000CET-MU_08-1",
         "Version": 23,
-        "Titel": "Hochwasser Vorwarnung",
+        "Titel": "Warnung vor Hochwasser",
         "Quelle": "Hochwasser",
         "QuellEndpunkt": "lhp",
         "Eventcode": null,
         "Kategorie": "Elementarereignis",
         "Klassifizierung": "Titel:hochwasser",
-        "Schweregrad": "Unknown",
-        "Dringlichkeit": "Future",
+        "Schweregrad": "Moderate",
+        "Dringlichkeit": "Immediate",
         "Meldungstyp": "Alert",
-        "Beginn": "2026-12-13T12:16:00+01:00",
+        "Beginn": "2026-12-14T05:30:00+01:00",
+        "Ablauf": null,
+        "MinLongitude": 12.6449,
+        "MaxLongitude": 13.0532,
+        "MinLatitude": 50.596,
+        "MaxLatitude": 50.7976,
+        "color": "#FF8C00",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.6449,
+              50.7261
+            ],
+            [
+              12.6676,
+              50.7246
+            ],
+            [
+              12.6947,
+              50.739
+            ],
+            [
+              12.7135,
+              50.7384
+            ],
+            [
+              12.7266,
+              50.7508
+            ],
+            [
+              12.7164,
+              50.7649
+            ],
+            [
+              12.7402,
+              50.7801
+            ],
+            [
+              12.756,
+              50.7712
+            ],
+            [
+              12.7789,
+              50.7902
+            ],
+            [
+              12.7932,
+              50.7843
+            ],
+            [
+              12.8462,
+              50.7976
+            ],
+            [
+              12.8936,
+              50.7832
+            ],
+            [
+              12.8942,
+              50.7553
+            ],
+            [
+              12.9112,
+              50.7441
+            ],
+            [
+              12.9363,
+              50.7533
+            ],
+            [
+              12.9637,
+              50.7525
+            ],
+            [
+              12.9899,
+              50.7672
+            ],
+            [
+              13.0169,
+              50.7692
+            ],
+            [
+              13.0226,
+              50.7495
+            ],
+            [
+              13.0366,
+              50.7492
+            ],
+            [
+              13.0532,
+              50.7336
+            ],
+            [
+              13.0088,
+              50.7164
+            ],
+            [
+              12.9831,
+              50.7283
+            ],
+            [
+              12.9143,
+              50.7212
+            ],
+            [
+              12.9011,
+              50.7109
+            ],
+            [
+              12.9378,
+              50.6896
+            ],
+            [
+              12.92,
+              50.6722
+            ],
+            [
+              12.8691,
+              50.6423
+            ],
+            [
+              12.8563,
+              50.6221
+            ],
+            [
+              12.8261,
+              50.6121
+            ],
+            [
+              12.8169,
+              50.596
+            ],
+            [
+              12.7823,
+              50.5982
+            ],
+            [
+              12.78,
+              50.6229
+            ],
+            [
+              12.7624,
+              50.6323
+            ],
+            [
+              12.7938,
+              50.6531
+            ],
+            [
+              12.7716,
+              50.6623
+            ],
+            [
+              12.7468,
+              50.65
+            ],
+            [
+              12.711,
+              50.6508
+            ],
+            [
+              12.6945,
+              50.6567
+            ],
+            [
+              12.7188,
+              50.6887
+            ],
+            [
+              12.7081,
+              50.6997
+            ],
+            [
+              12.6835,
+              50.7008
+            ],
+            [
+              12.6531,
+              50.7101
+            ],
+            [
+              12.6449,
+              50.7261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lhp.LHP.SN.2026-12-14T053000CET-MU_09-1#1",
+      "properties": {
+        "warnId": "lhp.LHP.SN.2026-12-14T053000CET-MU_09-1",
+        "strokeColor": "#FF8C00",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#FF8C00",
+        "fillOpacity": 0.45,
+        "zIndex": 30,
+        "FeatureID": "lhp.LHP.SN.2026-12-14T053000CET-MU_09-1#1",
+        "WarnungID": "lhp.LHP.SN.2026-12-14T053000CET-MU_09-1",
+        "Version": 23,
+        "Titel": "Warnung vor Hochwasser",
+        "Quelle": "Hochwasser",
+        "QuellEndpunkt": "lhp",
+        "Eventcode": null,
+        "Kategorie": "Elementarereignis",
+        "Klassifizierung": "Titel:hochwasser",
+        "Schweregrad": "Moderate",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-14T05:30:00+01:00",
+        "Ablauf": null,
+        "MinLongitude": 12.7399,
+        "MaxLongitude": 13.0488,
+        "MinLatitude": 50.7441,
+        "MaxLatitude": 50.9038,
+        "color": "#FF8C00",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.7399,
+              50.8295
+            ],
+            [
+              12.763,
+              50.8214
+            ],
+            [
+              12.8059,
+              50.8473
+            ],
+            [
+              12.8056,
+              50.8676
+            ],
+            [
+              12.8249,
+              50.8772
+            ],
+            [
+              12.8469,
+              50.8976
+            ],
+            [
+              12.8883,
+              50.9038
+            ],
+            [
+              12.9242,
+              50.8893
+            ],
+            [
+              12.9676,
+              50.8951
+            ],
+            [
+              12.99,
+              50.8916
+            ],
+            [
+              12.9996,
+              50.8742
+            ],
+            [
+              12.9866,
+              50.8649
+            ],
+            [
+              12.9867,
+              50.8523
+            ],
+            [
+              13.0075,
+              50.8522
+            ],
+            [
+              13.0488,
+              50.842
+            ],
+            [
+              13.0397,
+              50.8189
+            ],
+            [
+              13.0452,
+              50.8064
+            ],
+            [
+              13.0169,
+              50.7692
+            ],
+            [
+              12.9899,
+              50.7672
+            ],
+            [
+              12.9637,
+              50.7525
+            ],
+            [
+              12.9363,
+              50.7533
+            ],
+            [
+              12.9112,
+              50.7441
+            ],
+            [
+              12.8942,
+              50.7553
+            ],
+            [
+              12.8936,
+              50.7832
+            ],
+            [
+              12.8462,
+              50.7976
+            ],
+            [
+              12.7932,
+              50.7843
+            ],
+            [
+              12.7789,
+              50.7902
+            ],
+            [
+              12.7756,
+              50.8012
+            ],
+            [
+              12.7433,
+              50.8225
+            ],
+            [
+              12.7399,
+              50.8295
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lhp.LHP.ST.ala3512f98417f65a3540a73f29604839b3#1",
+      "properties": {
+        "warnId": "lhp.LHP.ST.ala3512f98417f65a3540a73f29604839b3",
+        "strokeColor": "#FF8C00",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#FF8C00",
+        "fillOpacity": 0.45,
+        "zIndex": 30,
+        "FeatureID": "lhp.LHP.ST.ala3512f98417f65a3540a73f29604839b3#1",
+        "WarnungID": "lhp.LHP.ST.ala3512f98417f65a3540a73f29604839b3",
+        "Version": 23,
+        "Titel": "Warnung vor einem mittleren Hochwasser",
+        "Quelle": "Hochwasser",
+        "QuellEndpunkt": "lhp",
+        "Eventcode": null,
+        "Kategorie": "Elementarereignis",
+        "Klassifizierung": "Titel:hochwasser",
+        "Schweregrad": "Moderate",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Update",
+        "Beginn": "2026-12-14T05:49:00+01:00",
+        "Ablauf": null,
+        "MinLongitude": 10.5615,
+        "MaxLongitude": 10.7957,
+        "MinLatitude": 51.7853,
+        "MaxLatitude": 52.0491,
+        "color": "#FF8C00",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.5615,
+              52.0046
+            ],
+            [
+              10.6002,
+              52.0073
+            ],
+            [
+              10.6356,
+              52.0139
+            ],
+            [
+              10.6553,
+              52.0254
+            ],
+            [
+              10.6483,
+              52.0421
+            ],
+            [
+              10.7013,
+              52.0491
+            ],
+            [
+              10.6968,
+              52.0189
+            ],
+            [
+              10.7102,
+              52.0167
+            ],
+            [
+              10.7423,
+              51.998
+            ],
+            [
+              10.7676,
+              51.9575
+            ],
+            [
+              10.7836,
+              51.9529
+            ],
+            [
+              10.7762,
+              51.9389
+            ],
+            [
+              10.7957,
+              51.8836
+            ],
+            [
+              10.7604,
+              51.858
+            ],
+            [
+              10.7319,
+              51.8468
+            ],
+            [
+              10.7356,
+              51.8348
+            ],
+            [
+              10.711,
+              51.8183
+            ],
+            [
+              10.6859,
+              51.8229
+            ],
+            [
+              10.6614,
+              51.8193
+            ],
+            [
+              10.6613,
+              51.8088
+            ],
+            [
+              10.6345,
+              51.787
+            ],
+            [
+              10.6142,
+              51.7993
+            ],
+            [
+              10.5793,
+              51.7853
+            ],
+            [
+              10.5762,
+              51.8431
+            ],
+            [
+              10.5832,
+              51.852
+            ],
+            [
+              10.6278,
+              51.8712
+            ],
+            [
+              10.6508,
+              51.8911
+            ],
+            [
+              10.6467,
+              51.9089
+            ],
+            [
+              10.6135,
+              51.9215
+            ],
+            [
+              10.613,
+              51.9385
+            ],
+            [
+              10.6234,
+              51.9578
+            ],
+            [
+              10.5866,
+              51.9809
+            ],
+            [
+              10.5615,
+              52.0046
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lhp.LHP.ST.ala9ce24144122a151035a68bcc29468279#1",
+      "properties": {
+        "warnId": "lhp.LHP.ST.ala9ce24144122a151035a68bcc29468279",
+        "strokeColor": "#FF8C00",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#FF8C00",
+        "fillOpacity": 0.45,
+        "zIndex": 30,
+        "FeatureID": "lhp.LHP.ST.ala9ce24144122a151035a68bcc29468279#1",
+        "WarnungID": "lhp.LHP.ST.ala9ce24144122a151035a68bcc29468279",
+        "Version": 23,
+        "Titel": "Warnung vor einem mittleren Hochwasser",
+        "Quelle": "Hochwasser",
+        "QuellEndpunkt": "lhp",
+        "Eventcode": null,
+        "Kategorie": "Elementarereignis",
+        "Klassifizierung": "Titel:hochwasser",
+        "Schweregrad": "Moderate",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Update",
+        "Beginn": "2026-12-14T05:49:00+01:00",
         "Ablauf": null,
         "MinLongitude": 10.5793,
         "MaxLongitude": 11.7882,
         "MinLatitude": 51.5868,
         "MaxLatitude": 52.2215,
-        "color": "#808080",
+        "color": "#FF8C00",
         "strokeWidth": 2
       },
       "geometry": {
@@ -4520,178 +5068,6 @@
             [
               10.5793,
               51.7853
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lhp.LHP.ST.ext0e8d6dfc382844ae16450d865d405924#1",
-      "properties": {
-        "warnId": "lhp.LHP.ST.ext0e8d6dfc382844ae16450d865d405924",
-        "strokeColor": "#808080",
-        "strokeOpacity": 1.0,
-        "strokeWeight": 1,
-        "fillColor": "#808080",
-        "fillOpacity": 0.35,
-        "zIndex": 10,
-        "FeatureID": "lhp.LHP.ST.ext0e8d6dfc382844ae16450d865d405924#1",
-        "WarnungID": "lhp.LHP.ST.ext0e8d6dfc382844ae16450d865d405924",
-        "Version": 23,
-        "Titel": "Hochwasser Vorwarnung",
-        "Quelle": "Hochwasser",
-        "QuellEndpunkt": "lhp",
-        "Eventcode": null,
-        "Kategorie": "Elementarereignis",
-        "Klassifizierung": "Titel:hochwasser",
-        "Schweregrad": "Unknown",
-        "Dringlichkeit": "Future",
-        "Meldungstyp": "Alert",
-        "Beginn": "2026-12-13T12:34:00+01:00",
-        "Ablauf": null,
-        "MinLongitude": 10.5615,
-        "MaxLongitude": 10.7957,
-        "MinLatitude": 51.7853,
-        "MaxLatitude": 52.0491,
-        "color": "#808080",
-        "strokeWidth": 2
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              10.5615,
-              52.0046
-            ],
-            [
-              10.6002,
-              52.0073
-            ],
-            [
-              10.6356,
-              52.0139
-            ],
-            [
-              10.6553,
-              52.0254
-            ],
-            [
-              10.6483,
-              52.0421
-            ],
-            [
-              10.7013,
-              52.0491
-            ],
-            [
-              10.6968,
-              52.0189
-            ],
-            [
-              10.7102,
-              52.0167
-            ],
-            [
-              10.7423,
-              51.998
-            ],
-            [
-              10.7676,
-              51.9575
-            ],
-            [
-              10.7836,
-              51.9529
-            ],
-            [
-              10.7762,
-              51.9389
-            ],
-            [
-              10.7957,
-              51.8836
-            ],
-            [
-              10.7604,
-              51.858
-            ],
-            [
-              10.7319,
-              51.8468
-            ],
-            [
-              10.7356,
-              51.8348
-            ],
-            [
-              10.711,
-              51.8183
-            ],
-            [
-              10.6859,
-              51.8229
-            ],
-            [
-              10.6614,
-              51.8193
-            ],
-            [
-              10.6613,
-              51.8088
-            ],
-            [
-              10.6345,
-              51.787
-            ],
-            [
-              10.6142,
-              51.7993
-            ],
-            [
-              10.5793,
-              51.7853
-            ],
-            [
-              10.5762,
-              51.8431
-            ],
-            [
-              10.5832,
-              51.852
-            ],
-            [
-              10.6278,
-              51.8712
-            ],
-            [
-              10.6508,
-              51.8911
-            ],
-            [
-              10.6467,
-              51.9089
-            ],
-            [
-              10.6135,
-              51.9215
-            ],
-            [
-              10.613,
-              51.9385
-            ],
-            [
-              10.6234,
-              51.9578
-            ],
-            [
-              10.5866,
-              51.9809
-            ],
-            [
-              10.5615,
-              52.0046
             ]
           ]
         ]

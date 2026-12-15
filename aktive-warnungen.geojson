@@ -3,17 +3,17 @@
   "features": [
     {
       "type": "Feature",
-      "id": "mow.DE-HH-HH-SE033-20261215-33-000#1",
+      "id": "mow.DE-HH-HH-SE033-20261215-33-001#1",
       "properties": {
-        "warnId": "mow.DE-HH-HH-SE033-20261215-33-000",
+        "warnId": "mow.DE-HH-HH-SE033-20261215-33-001",
         "strokeColor": "#F2C811",
         "strokeOpacity": 1.0,
         "strokeWeight": 1,
         "fillColor": "#F2C811",
         "fillOpacity": 0.4,
         "zIndex": 20,
-        "FeatureID": "mow.DE-HH-HH-SE033-20261215-33-000#1",
-        "WarnungID": "mow.DE-HH-HH-SE033-20261215-33-000",
+        "FeatureID": "mow.DE-HH-HH-SE033-20261215-33-001#1",
+        "WarnungID": "mow.DE-HH-HH-SE033-20261215-33-001",
         "Version": 23,
         "Titel": "Weltkriegsbombe gefunden - Hamburg-Heimfeld",
         "Quelle": "MoWaS",
@@ -23,8 +23,8 @@
         "Klassifizierung": "Eventcode",
         "Schweregrad": "Minor",
         "Dringlichkeit": "Immediate",
-        "Meldungstyp": "Alert",
-        "Beginn": "2026-12-15T15:09:31+01:00",
+        "Meldungstyp": "Update",
+        "Beginn": "2026-12-15T18:11:43+01:00",
         "Ablauf": null,
         "MinLongitude": 9.9506,
         "MaxLongitude": 9.9809,
@@ -3620,6 +3620,242 @@
             [
               11.9339,
               49.1951
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lhp.LHP.BY.16708_478#1",
+      "properties": {
+        "warnId": "lhp.LHP.BY.16708_478",
+        "strokeColor": "#FF8C00",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#FF8C00",
+        "fillOpacity": 0.45,
+        "zIndex": 30,
+        "FeatureID": "lhp.LHP.BY.16708_478#1",
+        "WarnungID": "lhp.LHP.BY.16708_478",
+        "Version": 23,
+        "Titel": "Hochwasserwarnung vor Ausuferungen und Überschwemmungen",
+        "Quelle": "Hochwasser",
+        "QuellEndpunkt": "lhp",
+        "Eventcode": null,
+        "Kategorie": "Elementarereignis",
+        "Klassifizierung": "Titel:hochwasser",
+        "Schweregrad": "Moderate",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-15T16:00:00+01:00",
+        "Ablauf": "2026-12-16T12:00:00+01:00",
+        "MinLongitude": 10.8826,
+        "MaxLongitude": 11.363,
+        "MinLatitude": 49.9896,
+        "MaxLatitude": 50.216,
+        "color": "#FF8C00",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8826,
+              50.0743
+            ],
+            [
+              10.885,
+              50.0928
+            ],
+            [
+              10.886,
+              50.108
+            ],
+            [
+              10.914,
+              50.1188
+            ],
+            [
+              10.937,
+              50.1127
+            ],
+            [
+              10.9473,
+              50.1282
+            ],
+            [
+              10.9282,
+              50.1392
+            ],
+            [
+              10.9242,
+              50.1506
+            ],
+            [
+              10.9913,
+              50.1746
+            ],
+            [
+              11.0078,
+              50.1775
+            ],
+            [
+              11.0104,
+              50.1932
+            ],
+            [
+              10.9867,
+              50.2071
+            ],
+            [
+              10.9916,
+              50.214
+            ],
+            [
+              11.0412,
+              50.216
+            ],
+            [
+              11.1025,
+              50.2104
+            ],
+            [
+              11.1254,
+              50.1946
+            ],
+            [
+              11.1719,
+              50.1856
+            ],
+            [
+              11.1984,
+              50.2019
+            ],
+            [
+              11.2262,
+              50.2042
+            ],
+            [
+              11.2311,
+              50.194
+            ],
+            [
+              11.2624,
+              50.1705
+            ],
+            [
+              11.2819,
+              50.1605
+            ],
+            [
+              11.3415,
+              50.16
+            ],
+            [
+              11.363,
+              50.149
+            ],
+            [
+              11.3553,
+              50.1259
+            ],
+            [
+              11.339,
+              50.1269
+            ],
+            [
+              11.3145,
+              50.1134
+            ],
+            [
+              11.2975,
+              50.0783
+            ],
+            [
+              11.3089,
+              50.0589
+            ],
+            [
+              11.3038,
+              50.0394
+            ],
+            [
+              11.2755,
+              50.0138
+            ],
+            [
+              11.2505,
+              50.0153
+            ],
+            [
+              11.2569,
+              50.0004
+            ],
+            [
+              11.2463,
+              49.9896
+            ],
+            [
+              11.1466,
+              50.0216
+            ],
+            [
+              11.1529,
+              50.0318
+            ],
+            [
+              11.1733,
+              50.0338
+            ],
+            [
+              11.1962,
+              50.0497
+            ],
+            [
+              11.181,
+              50.058
+            ],
+            [
+              11.1236,
+              50.0486
+            ],
+            [
+              11.0731,
+              50.035
+            ],
+            [
+              11.046,
+              50.0247
+            ],
+            [
+              11.0076,
+              50.0158
+            ],
+            [
+              10.9847,
+              50.0203
+            ],
+            [
+              10.9898,
+              50.0365
+            ],
+            [
+              10.95,
+              50.0497
+            ],
+            [
+              10.9305,
+              50.036
+            ],
+            [
+              10.8987,
+              50.0427
+            ],
+            [
+              10.8826,
+              50.0743
             ]
           ]
         ]

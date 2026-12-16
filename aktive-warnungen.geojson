@@ -3,6 +3,178 @@
   "features": [
     {
       "type": "Feature",
+      "id": "mow.DE-NW-EN-SE069-20261216-69-002#1",
+      "properties": {
+        "warnId": "mow.DE-NW-EN-SE069-20261216-69-002",
+        "strokeColor": "#D13438",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#D13438",
+        "fillOpacity": 0.5,
+        "zIndex": 40,
+        "FeatureID": "mow.DE-NW-EN-SE069-20261216-69-002#1",
+        "WarnungID": "mow.DE-NW-EN-SE069-20261216-69-002",
+        "Version": 23,
+        "Titel": "Kampfmittelfund - Witten",
+        "Quelle": "MoWaS",
+        "QuellEndpunkt": "mowas",
+        "Eventcode": "BBK-EVC-079",
+        "Kategorie": "Warnung",
+        "Klassifizierung": "Eventcode",
+        "Schweregrad": "Severe",
+        "Dringlichkeit": "Immediate",
+        "Meldungstyp": "Update",
+        "Beginn": "2026-12-16T15:48:14+01:00",
+        "Ablauf": null,
+        "MinLongitude": 7.3314,
+        "MaxLongitude": 7.3387,
+        "MinLatitude": 51.4304,
+        "MaxLatitude": 51.4349,
+        "color": "#D13438",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.3314,
+              51.4328
+            ],
+            [
+              7.3316,
+              51.4333
+            ],
+            [
+              7.3318,
+              51.4337
+            ],
+            [
+              7.3322,
+              51.4341
+            ],
+            [
+              7.3327,
+              51.4344
+            ],
+            [
+              7.3333,
+              51.4346
+            ],
+            [
+              7.3339,
+              51.4348
+            ],
+            [
+              7.3346,
+              51.4349
+            ],
+            [
+              7.3354,
+              51.4349
+            ],
+            [
+              7.3361,
+              51.4349
+            ],
+            [
+              7.3367,
+              51.4347
+            ],
+            [
+              7.3373,
+              51.4344
+            ],
+            [
+              7.3379,
+              51.4341
+            ],
+            [
+              7.3383,
+              51.4338
+            ],
+            [
+              7.3386,
+              51.4334
+            ],
+            [
+              7.3387,
+              51.4329
+            ],
+            [
+              7.3387,
+              51.4325
+            ],
+            [
+              7.3386,
+              51.432
+            ],
+            [
+              7.3383,
+              51.4316
+            ],
+            [
+              7.338,
+              51.4312
+            ],
+            [
+              7.3375,
+              51.4309
+            ],
+            [
+              7.3369,
+              51.4307
+            ],
+            [
+              7.3362,
+              51.4305
+            ],
+            [
+              7.3355,
+              51.4304
+            ],
+            [
+              7.3348,
+              51.4304
+            ],
+            [
+              7.3341,
+              51.4304
+            ],
+            [
+              7.3334,
+              51.4306
+            ],
+            [
+              7.3328,
+              51.4309
+            ],
+            [
+              7.3323,
+              51.4312
+            ],
+            [
+              7.3319,
+              51.4315
+            ],
+            [
+              7.3316,
+              51.4319
+            ],
+            [
+              7.3315,
+              51.4324
+            ],
+            [
+              7.3314,
+              51.4328
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lhp.LHP.ST.alab2a4eb922b2a7d5af5142ef994db3412#1",
       "properties": {
         "warnId": "lhp.LHP.ST.alab2a4eb922b2a7d5af5142ef994db3412",
@@ -871,178 +1043,6 @@
     },
     {
       "type": "Feature",
-      "id": "lhp.LHP.ST.ext9c562c266fb29f1f1be732468791b196#1",
-      "properties": {
-        "warnId": "lhp.LHP.ST.ext9c562c266fb29f1f1be732468791b196",
-        "strokeColor": "#808080",
-        "strokeOpacity": 1.0,
-        "strokeWeight": 1,
-        "fillColor": "#808080",
-        "fillOpacity": 0.35,
-        "zIndex": 10,
-        "FeatureID": "lhp.LHP.ST.ext9c562c266fb29f1f1be732468791b196#1",
-        "WarnungID": "lhp.LHP.ST.ext9c562c266fb29f1f1be732468791b196",
-        "Version": 23,
-        "Titel": "Hochwasser Vorwarnung",
-        "Quelle": "Hochwasser",
-        "QuellEndpunkt": "lhp",
-        "Eventcode": null,
-        "Kategorie": "Elementarereignis",
-        "Klassifizierung": "Titel:hochwasser",
-        "Schweregrad": "Unknown",
-        "Dringlichkeit": "Future",
-        "Meldungstyp": "Update",
-        "Beginn": "2026-12-15T11:49:00+01:00",
-        "Ablauf": null,
-        "MinLongitude": 10.5615,
-        "MaxLongitude": 10.7957,
-        "MinLatitude": 51.7853,
-        "MaxLatitude": 52.0491,
-        "color": "#808080",
-        "strokeWidth": 2
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              10.5615,
-              52.0046
-            ],
-            [
-              10.6002,
-              52.0073
-            ],
-            [
-              10.6356,
-              52.0139
-            ],
-            [
-              10.6553,
-              52.0254
-            ],
-            [
-              10.6483,
-              52.0421
-            ],
-            [
-              10.7013,
-              52.0491
-            ],
-            [
-              10.6968,
-              52.0189
-            ],
-            [
-              10.7102,
-              52.0167
-            ],
-            [
-              10.7423,
-              51.998
-            ],
-            [
-              10.7676,
-              51.9575
-            ],
-            [
-              10.7836,
-              51.9529
-            ],
-            [
-              10.7762,
-              51.9389
-            ],
-            [
-              10.7957,
-              51.8836
-            ],
-            [
-              10.7604,
-              51.858
-            ],
-            [
-              10.7319,
-              51.8468
-            ],
-            [
-              10.7356,
-              51.8348
-            ],
-            [
-              10.711,
-              51.8183
-            ],
-            [
-              10.6859,
-              51.8229
-            ],
-            [
-              10.6614,
-              51.8193
-            ],
-            [
-              10.6613,
-              51.8088
-            ],
-            [
-              10.6345,
-              51.787
-            ],
-            [
-              10.6142,
-              51.7993
-            ],
-            [
-              10.5793,
-              51.7853
-            ],
-            [
-              10.5762,
-              51.8431
-            ],
-            [
-              10.5832,
-              51.852
-            ],
-            [
-              10.6278,
-              51.8712
-            ],
-            [
-              10.6508,
-              51.8911
-            ],
-            [
-              10.6467,
-              51.9089
-            ],
-            [
-              10.6135,
-              51.9215
-            ],
-            [
-              10.613,
-              51.9385
-            ],
-            [
-              10.6234,
-              51.9578
-            ],
-            [
-              10.5866,
-              51.9809
-            ],
-            [
-              10.5615,
-              52.0046
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lhp.LHP.BY.16706_374#1",
       "properties": {
         "warnId": "lhp.LHP.BY.16706_374",
@@ -1371,17 +1371,17 @@
     },
     {
       "type": "Feature",
-      "id": "lhp.LHP.ST.cat2ecfa332c1ec5d80524f67223fb0028f#1",
+      "id": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#1",
       "properties": {
-        "warnId": "lhp.LHP.ST.cat2ecfa332c1ec5d80524f67223fb0028f",
+        "warnId": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
         "strokeColor": "#808080",
         "strokeOpacity": 1.0,
         "strokeWeight": 1,
         "fillColor": "#808080",
         "fillOpacity": 0.35,
         "zIndex": 10,
-        "FeatureID": "lhp.LHP.ST.cat2ecfa332c1ec5d80524f67223fb0028f#1",
-        "WarnungID": "lhp.LHP.ST.cat2ecfa332c1ec5d80524f67223fb0028f",
+        "FeatureID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#1",
+        "WarnungID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
         "Version": 23,
         "Titel": "Hochwasser Vorwarnung",
         "Quelle": "Hochwasser",
@@ -1391,8 +1391,348 @@
         "Klassifizierung": "Titel:hochwasser",
         "Schweregrad": "Unknown",
         "Dringlichkeit": "Future",
-        "Meldungstyp": "Update",
-        "Beginn": "2026-12-14T13:27:00+01:00",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-15T21:03:00+01:00",
+        "Ablauf": null,
+        "MinLongitude": 11.9526,
+        "MaxLongitude": 12.1903,
+        "MinLatitude": 51.3783,
+        "MaxLatitude": 51.5453,
+        "color": "#808080",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.9526,
+              51.4326
+            ],
+            [
+              11.9593,
+              51.4462
+            ],
+            [
+              11.9836,
+              51.4734
+            ],
+            [
+              11.9878,
+              51.4905
+            ],
+            [
+              11.9779,
+              51.4999
+            ],
+            [
+              11.98,
+              51.5275
+            ],
+            [
+              11.9919,
+              51.5453
+            ],
+            [
+              12.0304,
+              51.5252
+            ],
+            [
+              12.0514,
+              51.531
+            ],
+            [
+              12.0949,
+              51.5162
+            ],
+            [
+              12.1387,
+              51.5121
+            ],
+            [
+              12.1264,
+              51.4972
+            ],
+            [
+              12.1231,
+              51.4747
+            ],
+            [
+              12.1128,
+              51.4635
+            ],
+            [
+              12.1262,
+              51.4491
+            ],
+            [
+              12.1606,
+              51.4272
+            ],
+            [
+              12.1872,
+              51.4257
+            ],
+            [
+              12.1746,
+              51.4101
+            ],
+            [
+              12.1775,
+              51.3868
+            ],
+            [
+              12.1903,
+              51.3783
+            ],
+            [
+              12.1594,
+              51.3871
+            ],
+            [
+              12.1395,
+              51.3827
+            ],
+            [
+              12.1213,
+              51.3907
+            ],
+            [
+              12.0935,
+              51.3881
+            ],
+            [
+              12.0476,
+              51.391
+            ],
+            [
+              12.0412,
+              51.3804
+            ],
+            [
+              12.0064,
+              51.3845
+            ],
+            [
+              11.9764,
+              51.4076
+            ],
+            [
+              11.9552,
+              51.4072
+            ],
+            [
+              11.9526,
+              51.4326
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#2",
+      "properties": {
+        "warnId": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
+        "strokeColor": "#808080",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#808080",
+        "fillOpacity": 0.35,
+        "zIndex": 10,
+        "FeatureID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#2",
+        "WarnungID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
+        "Version": 23,
+        "Titel": "Hochwasser Vorwarnung",
+        "Quelle": "Hochwasser",
+        "QuellEndpunkt": "lhp",
+        "Eventcode": null,
+        "Kategorie": "Elementarereignis",
+        "Klassifizierung": "Titel:hochwasser",
+        "Schweregrad": "Unknown",
+        "Dringlichkeit": "Future",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-15T21:03:00+01:00",
+        "Ablauf": null,
+        "MinLongitude": 11.9461,
+        "MaxLongitude": 12.291,
+        "MinLatitude": 50.9396,
+        "MaxLatitude": 51.1928,
+        "color": "#808080",
+        "strokeWidth": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.9461,
+              51.0302
+            ],
+            [
+              11.9606,
+              51.0395
+            ],
+            [
+              11.9823,
+              51.0787
+            ],
+            [
+              12.0129,
+              51.095
+            ],
+            [
+              12.0361,
+              51.0925
+            ],
+            [
+              12.0932,
+              51.1091
+            ],
+            [
+              12.1168,
+              51.1404
+            ],
+            [
+              12.1405,
+              51.1584
+            ],
+            [
+              12.1601,
+              51.1667
+            ],
+            [
+              12.1554,
+              51.1754
+            ],
+            [
+              12.189,
+              51.1928
+            ],
+            [
+              12.2015,
+              51.1885
+            ],
+            [
+              12.203,
+              51.169
+            ],
+            [
+              12.1947,
+              51.1417
+            ],
+            [
+              12.2274,
+              51.1368
+            ],
+            [
+              12.2234,
+              51.1201
+            ],
+            [
+              12.2311,
+              51.1034
+            ],
+            [
+              12.2779,
+              51.0991
+            ],
+            [
+              12.283,
+              51.0927
+            ],
+            [
+              12.2827,
+              51.0845
+            ],
+            [
+              12.2584,
+              51.0664
+            ],
+            [
+              12.2491,
+              51.0375
+            ],
+            [
+              12.2859,
+              51.0394
+            ],
+            [
+              12.291,
+              51.0191
+            ],
+            [
+              12.262,
+              50.9906
+            ],
+            [
+              12.2404,
+              50.9765
+            ],
+            [
+              12.2397,
+              50.9536
+            ],
+            [
+              12.2122,
+              50.9396
+            ],
+            [
+              12.1814,
+              50.9768
+            ],
+            [
+              12.1444,
+              50.9628
+            ],
+            [
+              12.0919,
+              50.9772
+            ],
+            [
+              12.0333,
+              50.9722
+            ],
+            [
+              12.0147,
+              50.9841
+            ],
+            [
+              11.9792,
+              51.0149
+            ],
+            [
+              11.9461,
+              51.0302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lhp.LHP.ST.cat5ab872d94582d302bde0cfa994c75f92#1",
+      "properties": {
+        "warnId": "lhp.LHP.ST.cat5ab872d94582d302bde0cfa994c75f92",
+        "strokeColor": "#808080",
+        "strokeOpacity": 1.0,
+        "strokeWeight": 1,
+        "fillColor": "#808080",
+        "fillOpacity": 0.35,
+        "zIndex": 10,
+        "FeatureID": "lhp.LHP.ST.cat5ab872d94582d302bde0cfa994c75f92#1",
+        "WarnungID": "lhp.LHP.ST.cat5ab872d94582d302bde0cfa994c75f92",
+        "Version": 23,
+        "Titel": "Hochwasser Vorwarnung",
+        "Quelle": "Hochwasser",
+        "QuellEndpunkt": "lhp",
+        "Eventcode": null,
+        "Kategorie": "Elementarereignis",
+        "Klassifizierung": "Titel:hochwasser",
+        "Schweregrad": "Unknown",
+        "Dringlichkeit": "Future",
+        "Meldungstyp": "Alert",
+        "Beginn": "2026-12-16T14:17:00+01:00",
         "Ablauf": null,
         "MinLongitude": 10.5793,
         "MaxLongitude": 11.7882,
@@ -1891,17 +2231,17 @@
     },
     {
       "type": "Feature",
-      "id": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#1",
+      "id": "lhp.LHP.ST.extd2d97030726908ae5073315bcbf535f0#1",
       "properties": {
-        "warnId": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
+        "warnId": "lhp.LHP.ST.extd2d97030726908ae5073315bcbf535f0",
         "strokeColor": "#808080",
         "strokeOpacity": 1.0,
         "strokeWeight": 1,
         "fillColor": "#808080",
         "fillOpacity": 0.35,
         "zIndex": 10,
-        "FeatureID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#1",
-        "WarnungID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
+        "FeatureID": "lhp.LHP.ST.extd2d97030726908ae5073315bcbf535f0#1",
+        "WarnungID": "lhp.LHP.ST.extd2d97030726908ae5073315bcbf535f0",
         "Version": 23,
         "Titel": "Hochwasser Vorwarnung",
         "Quelle": "Hochwasser",
@@ -1912,12 +2252,12 @@
         "Schweregrad": "Unknown",
         "Dringlichkeit": "Future",
         "Meldungstyp": "Alert",
-        "Beginn": "2026-12-15T21:03:00+01:00",
+        "Beginn": "2026-12-16T14:24:00+01:00",
         "Ablauf": null,
-        "MinLongitude": 11.9526,
-        "MaxLongitude": 12.1903,
-        "MinLatitude": 51.3783,
-        "MaxLatitude": 51.5453,
+        "MinLongitude": 10.5615,
+        "MaxLongitude": 10.7957,
+        "MinLatitude": 51.7853,
+        "MaxLatitude": 52.0491,
         "color": "#808080",
         "strokeWidth": 2
       },
@@ -1926,304 +2266,136 @@
         "coordinates": [
           [
             [
-              11.9526,
-              51.4326
+              10.5615,
+              52.0046
             ],
             [
-              11.9593,
-              51.4462
+              10.6002,
+              52.0073
             ],
             [
-              11.9836,
-              51.4734
+              10.6356,
+              52.0139
             ],
             [
-              11.9878,
-              51.4905
+              10.6553,
+              52.0254
             ],
             [
-              11.9779,
-              51.4999
+              10.6483,
+              52.0421
             ],
             [
-              11.98,
-              51.5275
+              10.7013,
+              52.0491
             ],
             [
-              11.9919,
-              51.5453
+              10.6968,
+              52.0189
             ],
             [
-              12.0304,
-              51.5252
+              10.7102,
+              52.0167
             ],
             [
-              12.0514,
-              51.531
+              10.7423,
+              51.998
             ],
             [
-              12.0949,
-              51.5162
+              10.7676,
+              51.9575
             ],
             [
-              12.1387,
-              51.5121
+              10.7836,
+              51.9529
             ],
             [
-              12.1264,
-              51.4972
+              10.7762,
+              51.9389
             ],
             [
-              12.1231,
-              51.4747
+              10.7957,
+              51.8836
             ],
             [
-              12.1128,
-              51.4635
+              10.7604,
+              51.858
             ],
             [
-              12.1262,
-              51.4491
+              10.7319,
+              51.8468
             ],
             [
-              12.1606,
-              51.4272
+              10.7356,
+              51.8348
             ],
             [
-              12.1872,
-              51.4257
+              10.711,
+              51.8183
             ],
             [
-              12.1746,
-              51.4101
+              10.6859,
+              51.8229
             ],
             [
-              12.1775,
-              51.3868
+              10.6614,
+              51.8193
             ],
             [
-              12.1903,
-              51.3783
+              10.6613,
+              51.8088
             ],
             [
-              12.1594,
-              51.3871
+              10.6345,
+              51.787
             ],
             [
-              12.1395,
-              51.3827
+              10.6142,
+              51.7993
             ],
             [
-              12.1213,
-              51.3907
+              10.5793,
+              51.7853
             ],
             [
-              12.0935,
-              51.3881
+              10.5762,
+              51.8431
             ],
             [
-              12.0476,
-              51.391
+              10.5832,
+              51.852
             ],
             [
-              12.0412,
-              51.3804
+              10.6278,
+              51.8712
             ],
             [
-              12.0064,
-              51.3845
+              10.6508,
+              51.8911
             ],
             [
-              11.9764,
-              51.4076
+              10.6467,
+              51.9089
             ],
             [
-              11.9552,
-              51.4072
+              10.6135,
+              51.9215
             ],
             [
-              11.9526,
-              51.4326
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#2",
-      "properties": {
-        "warnId": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
-        "strokeColor": "#808080",
-        "strokeOpacity": 1.0,
-        "strokeWeight": 1,
-        "fillColor": "#808080",
-        "fillOpacity": 0.35,
-        "zIndex": 10,
-        "FeatureID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33#2",
-        "WarnungID": "lhp.LHP.ST.cat8762a7945bef4c74d9aef7e77a90de33",
-        "Version": 23,
-        "Titel": "Hochwasser Vorwarnung",
-        "Quelle": "Hochwasser",
-        "QuellEndpunkt": "lhp",
-        "Eventcode": null,
-        "Kategorie": "Elementarereignis",
-        "Klassifizierung": "Titel:hochwasser",
-        "Schweregrad": "Unknown",
-        "Dringlichkeit": "Future",
-        "Meldungstyp": "Alert",
-        "Beginn": "2026-12-15T21:03:00+01:00",
-        "Ablauf": null,
-        "MinLongitude": 11.9461,
-        "MaxLongitude": 12.291,
-        "MinLatitude": 50.9396,
-        "MaxLatitude": 51.1928,
-        "color": "#808080",
-        "strokeWidth": 2
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              11.9461,
-              51.0302
+              10.613,
+              51.9385
             ],
             [
-              11.9606,
-              51.0395
+              10.6234,
+              51.9578
             ],
             [
-              11.9823,
-              51.0787
+              10.5866,
+              51.9809
             ],
             [
-              12.0129,
-              51.095
-            ],
-            [
-              12.0361,
-              51.0925
-            ],
-            [
-              12.0932,
-              51.1091
-            ],
-            [
-              12.1168,
-              51.1404
-            ],
-            [
-              12.1405,
-              51.1584
-            ],
-            [
-              12.1601,
-              51.1667
-            ],
-            [
-              12.1554,
-              51.1754
-            ],
-            [
-              12.189,
-              51.1928
-            ],
-            [
-              12.2015,
-              51.1885
-            ],
-            [
-              12.203,
-              51.169
-            ],
-            [
-              12.1947,
-              51.1417
-            ],
-            [
-              12.2274,
-              51.1368
-            ],
-            [
-              12.2234,
-              51.1201
-            ],
-            [
-              12.2311,
-              51.1034
-            ],
-            [
-              12.2779,
-              51.0991
-            ],
-            [
-              12.283,
-              51.0927
-            ],
-            [
-              12.2827,
-              51.0845
-            ],
-            [
-              12.2584,
-              51.0664
-            ],
-            [
-              12.2491,
-              51.0375
-            ],
-            [
-              12.2859,
-              51.0394
-            ],
-            [
-              12.291,
-              51.0191
-            ],
-            [
-              12.262,
-              50.9906
-            ],
-            [
-              12.2404,
-              50.9765
-            ],
-            [
-              12.2397,
-              50.9536
-            ],
-            [
-              12.2122,
-              50.9396
-            ],
-            [
-              12.1814,
-              50.9768
-            ],
-            [
-              12.1444,
-              50.9628
-            ],
-            [
-              12.0919,
-              50.9772
-            ],
-            [
-              12.0333,
-              50.9722
-            ],
-            [
-              12.0147,
-              50.9841
-            ],
-            [
-              11.9792,
-              51.0149
-            ],
-            [
-              11.9461,
-              51.0302
+              10.5615,
+              52.0046
             ]
           ]
         ]

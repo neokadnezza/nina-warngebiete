@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-22T18:11:57Z",
-  "started_at_utc": "2026-12-22T18:11:57Z",
+  "generated_at_utc": "2026-12-22T21:12:03Z",
+  "started_at_utc": "2026-12-22T21:12:02Z",
   "sources_requested": [
     "mowas",
     "dwd",
@@ -10,7 +10,7 @@
     "police"
   ],
   "source_counts": {
-    "MoWaS": 3,
+    "MoWaS": 2,
     "DWD": 0,
     "KATWARN": 0,
     "BIWAPP": 0,
@@ -18,7 +18,7 @@
     "Polizei": 0
   },
   "source_errors": {},
-  "overview_total": 3,
+  "overview_total": 2,
   "active_total": 2,
   "relevant_total": 0,
   "unclassified_total": 0,

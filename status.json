@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T00:23:46Z",
-  "started_at_utc": "2026-12-29T00:23:45Z",
+  "generated_at_utc": "2026-12-29T03:24:08Z",
+  "started_at_utc": "2026-12-29T03:24:07Z",
   "sources_requested": [
     "mowas",
     "dwd",
@@ -10,8 +10,8 @@
     "police"
   ],
   "source_counts": {
-    "MoWaS": 2,
-    "DWD": 6,
+    "MoWaS": 3,
+    "DWD": 5,
     "KATWARN": 0,
     "BIWAPP": 0,
     "Hochwasser": 7,
@@ -21,7 +21,7 @@
   "overview_total": 15,
   "active_total": 15,
   "relevant_total": 7,
-  "unclassified_total": 6,
+  "unclassified_total": 5,
   "geometry_requests_failed": 0,
   "warnings_without_geometry": 0,
   "feature_count": 7,

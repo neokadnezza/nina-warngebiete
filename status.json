@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T18:25:21Z",
-  "started_at_utc": "2026-12-29T18:25:18Z",
+  "generated_at_utc": "2026-12-29T21:25:30Z",
+  "started_at_utc": "2026-12-29T21:25:28Z",
   "sources_requested": [
     "mowas",
     "dwd",
@@ -27,5 +27,5 @@
   "feature_count": 11,
   "sha256": "cdc8df0dd144add4e551c3a5c18887538da15cbe2af731aa3933eac7788cf897",
   "uploaded_to_github": true,
-  "github_changed": true
+  "github_changed": false
 }

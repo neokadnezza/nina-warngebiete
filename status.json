@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T00:27:47Z",
-  "started_at_utc": "2026-12-31T00:27:43Z",
+  "generated_at_utc": "2026-12-31T03:27:55Z",
+  "started_at_utc": "2026-12-31T03:27:50Z",
   "sources_requested": [
     "mowas",
     "dwd",
@@ -10,22 +10,22 @@
     "police"
   ],
   "source_counts": {
-    "MoWaS": 6,
-    "DWD": 11,
+    "MoWaS": 8,
+    "DWD": 10,
     "KATWARN": 0,
     "BIWAPP": 0,
     "Hochwasser": 10,
     "Polizei": 0
   },
   "source_errors": {},
-  "overview_total": 27,
-  "active_total": 26,
-  "relevant_total": 11,
+  "overview_total": 28,
+  "active_total": 27,
+  "relevant_total": 10,
   "unclassified_total": 10,
   "geometry_requests_failed": 0,
   "warnings_without_geometry": 0,
-  "feature_count": 11,
-  "sha256": "d3e6773cbdd9a2f97e0b36b37c4ce58a336ec616b37e36f1f67116327664e9f5",
+  "feature_count": 10,
+  "sha256": "1fb47da05b733dc04a4cf4a1d6a84c46ebd391aca86ce6d5a8b7c9a14e5bb2d4",
   "uploaded_to_github": true,
   "github_changed": true
 }
